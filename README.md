@@ -16,47 +16,47 @@ help people grow, build confidence, and do meaningful work in tech.
 <table align="center">
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=react" alt="icon" width="48" height="48" />
       <br>React
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=python" alt="icon" width="48" height="48" />
       </a>
       <br>Python
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=javascript" alt="icon" width="48" height="48" />
       <br>JavaScript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=cpp" alt="icon" width="48" height="48" />
       <br>C++
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=webpack" alt="icon" width="48" height="48" />
       <br>Webpack
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=mysql" alt="icon" width="48" height="48" />
       <br>MySQL
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=typescript" alt="icon" width="48" height="48" />
       <br>TypeScript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=aws" alt="icon" width="48" height="48" />
       <br>AWS
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=docker" alt="icon" width="48" height="48" />
       <br>Docker
     </td>
   </tr>
   <tr>
   <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=django" alt="icon" width="48" height="48" />
       <br>Django
     <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=github" alt="icon" width="48" height="48" />
@@ -102,7 +102,7 @@ help people grow, build confidence, and do meaningful work in tech.
       </td>
       </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/redux-icon.svg" width="48" height="48" alt="Redux" />
+        <img src="https://skillicons.dev/icons?i=redux" alt="icon" width="48" height="48" />
       <br>Redux
     </td>
             <td align="center" width="96">
@@ -110,7 +110,7 @@ help people grow, build confidence, and do meaningful work in tech.
       <br>VsCode
     </td>
               <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="48" height="48" alt="REST Client" />
+        <img src="https://skillicons.dev/icons?i=rest" alt="icon" width="48" height="48" />
       <br>REST Client
     </td>
               <td align="center" width="96">
@@ -118,11 +118,11 @@ help people grow, build confidence, and do meaningful work in tech.
       <br>Vue
     </td>
               <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/prettier-icon.svg" width="48" height="48" alt="Prettier" />
+        <img src="https://skillicons.dev/icons?i=prettier" alt="icon" width="48" height="48" />
       <br>Prettier
     </td>
               <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/graphql-icon.svg" width="48" height="48" alt="GraphQL" />
+        <img src="https://skillicons.dev/icons?i=graphql" alt="icon" width="48" height="48" />
       <br>GraphQL
     </td>
     <td align="center" width="96">
