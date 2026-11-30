@@ -110,16 +110,16 @@ help people grow, build confidence, and do meaningful work in tech.
       <br>VsCode
     </td>
               <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=rest" alt="icon" width="48" height="48" />
-      <br>REST Client
+        <img src="https://skillicons.dev/icons?i=c#" alt="icon" width="48" height="48" />
+      <br>C#
     </td>
               <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=vue" width="48" height="48" alt="Vue" />
       <br>Vue
     </td>
               <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=prettier" alt="icon" width="48" height="48" />
-      <br>Prettier
+        <img src="https://skillicons.dev/icons?i=nextjs" alt="icon" width="48" height="48" />
+      <br>NextJS
     </td>
               <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=graphql" alt="icon" width="48" height="48" />
